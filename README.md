@@ -52,7 +52,8 @@ To control the status of the given lamp by using two-way switches.
 **Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
-<img width="1281" height="680" alt="WhatsApp Image 2026-10-24 at 10 51 05 PM" src="https://github.com/user-attachments/assets/3610bf85-f8d2-4a38-8fa6-512b30a4ec4a" />
+<img width="1280" height="923" alt="BEEE Tabulation" src="https://github.com/user-attachments/assets/6209979b-71ea-4649-ab23-1ebba00189b3" />
+
 
 ## B. CROSS CONNECTION
 
@@ -63,7 +64,8 @@ To control the status of the given lamp by using two-way switches.
 **Figure 2:** Staircase wiring – cross connection
 
 ### Tabulation 2: Truth table – cross connection
-<img width="1278" height="724" alt="WhatsApp Image 2026-10-24 at 10 51 05 PM (1)" src="https://github.com/user-attachments/assets/cf5cfb8a-e0cf-4f60-8271-cc7617c8cff5" />
+<img width="1280" height="914" alt="BEEE tabulation 2" src="https://github.com/user-attachments/assets/8485ee0e-6d34-47b7-a656-9432af2ab89a" />
+
 
 ## RESULT
 
